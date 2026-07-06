@@ -1,0 +1,6 @@
+{
+  "name": "QR Code Generator & Tracker",
+  "description": "Mass QR Code Generator with customizable design, CSV/Excel import, bulk download (ZIP/PDF), and scan-tracking dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
